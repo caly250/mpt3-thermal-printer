@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+spool/
+_clip_imgs/
+_md_out/
+*.log
+*.pdf
+*.png
